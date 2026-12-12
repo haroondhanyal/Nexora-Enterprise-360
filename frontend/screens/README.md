@@ -80,6 +80,7 @@ Screen source is grouped by product under `frontend/apps/<app>/screens/`. Every 
 | Nexora Platform | `integrations` | [Integrations](../apps/platform/screens/integrations/screen.js) |
 | Nexora Platform | `notifications` | [Notifications](../apps/platform/screens/notifications/screen.js) |
 | Nexora Platform | `organization` | [Organization](../apps/platform/screens/organization/screen.js) |
+| Nexora Platform | `profile_settings` | [Profile & settings](../apps/platform/screens/profile_settings/screen.js) |
 | Nexora Platform | `payment_gateways` | [Payment Gateways](../apps/platform/screens/payment_gateways/screen.js) |
 | Nexora Platform | `reports` | [Reports](../apps/platform/screens/reports/screen.js) |
 | Nexora Platform | `roles` | [Roles](../apps/platform/screens/roles/screen.js) |

@@ -19,6 +19,7 @@ import { render as render17 } from '../apps/crm/screens/segments/render.js';
 import { render as render18 } from '../apps/crm/screens/campaigns/render.js';
 import { render as render19 } from '../apps/supply-chain/screens/barcode_scans/render.js';
 import { render as render20 } from '../apps/logistics/screens/route_plans/render.js';
+import { render as render21 } from '../apps/platform/screens/profile_settings/render.js';
 import { screen as screen0 } from '../apps/platform/screens/dashboard/screen.js';
 import { screen as screen1 } from '../apps/platform/screens/activity/screen.js';
 import { screen as screen2 } from '../apps/crm/screens/leads/screen.js';
@@ -101,7 +102,9 @@ import { screen as screen_payment_gateways } from '../apps/platform/screens/paym
 import { screen as screen_barcode_scans } from '../apps/supply-chain/screens/barcode_scans/screen.js';
 import { screen as screen_leave_requests } from '../apps/hrm/screens/leave_requests/screen.js';
 import { screen as screen_approval_policies } from '../apps/erp/screens/approval_policies/screen.js';
+import { screen as screen_profile_settings } from '../apps/platform/screens/profile_settings/screen.js';
 export const screens = {
+  'profile_settings': screen_profile_settings,
   'barcode_scans': screen_barcode_scans,
   'leave_requests': screen_leave_requests,
   'approval_policies': screen_approval_policies,
@@ -205,7 +208,8 @@ export const screenRenderers = {
   'segments': render17,
   'campaigns': render18,
   'barcode_scans': render19,
-  'route_plans': render20
+  'route_plans': render20,
+  'profile_settings': render21
 };
 export const definitions = Object.fromEntries(Object.entries(screens).filter(([,screen])=>screen.definition).map(([id,screen])=>[id,screen.definition]));
 export const columns = Object.fromEntries(Object.entries(screens).filter(([,screen])=>screen.columns).map(([id,screen])=>[id,screen.columns]));

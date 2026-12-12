@@ -128,7 +128,7 @@ The JSON database is created at `data/nexora.json` on the first write. Stop the 
 
 ### Platform
 
-- Create an organization, invite team members, manage built-in roles and store private documents locally.
+- Create an organization, invite team members, manage built-in roles, edit your profile and photo, change your password, and store private documents locally.
 - View role-scoped analytics/CSV reports, audit history, notifications and rule-based business insights.
 - Store integration, email, carrier, AI and payment-provider setup metadata. Provider calls, email delivery and paid subscription renewals are not connected.
 

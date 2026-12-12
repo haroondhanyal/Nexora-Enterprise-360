@@ -17,6 +17,7 @@ This folder contains the Nexora Platform user interface. Each screen owns its UI
 | `notifications` | [Notifications](./screens/notifications/) | [`screen.js`](./screens/notifications/screen.js) | Custom/local |
 | `organization` | [Organization](./screens/organization/) | [`screen.js`](./screens/organization/screen.js) | Custom/local |
 | `payment_gateways` | [Payment Gateways](./screens/payment_gateways/) | [`screen.js`](./screens/payment_gateways/screen.js) | [`api.js`](../../../backend/apps/platform/modules/payment_gateways/api.js) |
+| `profile_settings` | [Profile & settings](./screens/profile_settings/) | [`screen.js`](./screens/profile_settings/screen.js) | Custom/local |
 | `reports` | [Reports](./screens/reports/) | [`screen.js`](./screens/reports/screen.js) | Custom/local |
 | `roles` | [Roles](./screens/roles/) | [`screen.js`](./screens/roles/screen.js) | [`api.js`](../../../backend/apps/platform/modules/roles/api.js) |
 | `subscriptions` | [Subscriptions](./screens/subscriptions/) | [`screen.js`](./screens/subscriptions/screen.js) | [`api.js`](../../../backend/apps/platform/modules/subscriptions/api.js) |

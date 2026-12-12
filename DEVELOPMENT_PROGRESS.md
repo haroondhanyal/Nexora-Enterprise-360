@@ -2,7 +2,7 @@
 
 This project is a local, dependency-free application. Its database is the private JSON file `data/nexora.json`; it does not use PostgreSQL, SQL, Redis or an external database service.
 
-The UI is organized into 7 product apps under `frontend/apps/` (CRM, Logistics, Supply Chain, HRM, ERP, Projects and Platform). Each of the 81 sidebar screens has its own app-owned folder with `screen.js` and, for custom layouts, a colocated `render.js`. The 65 record APIs are grouped by product under `backend/apps/<app>/modules/`; the shared tenant-safe router loads their contracts at startup. Per-app indexes are in each app's README, and the complete lists are in `frontend/screens/README.md` and `backend/modules/README.md`.
+The UI is organized into 7 product apps under `frontend/apps/` (CRM, Logistics, Supply Chain, HRM, ERP, Projects and Platform). The 81 business screens each have an app-owned folder; the account profile screen has its own app-owned folder and renderer and opens from the user avatar. The 65 record APIs are grouped by product under `backend/apps/<app>/modules/`; the shared tenant-safe router loads their contracts at startup. Per-app indexes are in each app's README, and the complete lists are in `frontend/screens/README.md` and `backend/modules/README.md`.
 
 ## Phase 1 · CRM foundation
 
@@ -72,7 +72,7 @@ The UI is organized into 7 product apps under `frontend/apps/` (CRM, Logistics, 
 - Audit log screen shows organization activity provided by the API.
 - In-app notification center stores automation-triggered notifications and operational alerts per organization/user; it checks overdue tasks, invoices and shipments, expiring contracts/licenses, and low stock at sign-in and every 15 minutes.
 - Business insights screen provides deterministic low-stock, overdue invoice, shipment and task summaries; it does not call an AI model.
-- Organization-scoped automation rule, subscription and integration registry records with owner/admin API access. An active automation rule can write an audit event for a supported local trigger.
+- Personal profile settings include editable display name, private profile photo, and current-password-verified password changes. Organization-scoped automation rule, subscription and integration registry records with owner/admin API access. An active automation rule can write an audit event for a supported local trigger.
 - Local subscription seat limits are checked when issuing team invitations. Organization settings store currency, timezone and fiscal-year start.
 
 ### Not implemented
