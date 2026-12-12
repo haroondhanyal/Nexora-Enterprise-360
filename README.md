@@ -42,6 +42,77 @@ The app runs with Node.js and browser JavaScript. It has no third-party runtime 
 
 These are domain modules within one local application. They are not separately deployed microservices. Each screen still has an independent folder, form definition and table columns. A custom screen also keeps its renderer beside its definition.
 
+## Screens and user journeys
+
+The screenshots below come from the running local app with sample workspace data. Each product has its own screen directory in [`frontend/apps/`](frontend/apps/); the screen registry connects those screens to the shared navigation and local API.
+
+### Workspace overview
+
+Start at the workspace dashboard to see cross-team counts and recent CRM, logistics, finance and project records. On phones, the menu button opens the module navigation; the dashboard cards reflow to two columns without horizontal scrolling.
+
+<table>
+  <tr>
+    <td><img src="assets/screenshots/overview.jpg" width="100%" alt="Nexora workspace dashboard on desktop"></td>
+    <td><img src="assets/screenshots/overview-mobile.jpg" width="100%" alt="Nexora workspace dashboard on a phone"></td>
+  </tr>
+  <tr><td align="center"><b>Desktop overview</b></td><td align="center"><b>Mobile overview</b></td></tr>
+</table>
+
+### CRM: qualify a lead
+
+Add a prospect, follow its qualification status, then convert a qualified lead into a customer. Continue the relationship through opportunities, quotations, contracts and support tickets.
+
+<img src="assets/screenshots/crm.jpg" width="100%" alt="CRM lead list with a qualified prospect">
+
+### Supply chain and sales: prepare an order
+
+Review the product catalog and warehouse stock, create a customer sales order, and fulfill it against available inventory. The order links to its customer, product and warehouse so the operations team can follow the same record.
+
+<table>
+  <tr>
+    <td><img src="assets/screenshots/supply-chain.jpg" width="100%" alt="Nexora supply chain product catalog"></td>
+    <td><img src="assets/screenshots/sales-orders.jpg" width="100%" alt="Nexora customer sales orders"></td>
+  </tr>
+</table>
+
+### Logistics: deliver the order
+
+Create a shipment from the customer order, assign a trip, vehicle and driver, then record tracking events and delivery proof. Shipment status remains visible to customer support and the workspace dashboard.
+
+<img src="assets/screenshots/logistics.jpg" width="100%" alt="Nexora shipment operations list">
+
+### HRM: manage the team
+
+Keep employee, leave, timesheet, payroll and asset records in the HR app. Role-based screens scope staff access to the work they need.
+
+<img src="assets/screenshots/hrm.jpg" width="100%" alt="Nexora employee directory">
+
+### ERP: follow the money
+
+Create and track customer invoices and payments; manage supplier bills, expenses, bank matching, journal entries and approval requests in the finance screens.
+
+<img src="assets/screenshots/erp.jpg" width="100%" alt="Nexora invoice list">
+
+### Projects: coordinate delivery work
+
+Organize the rollout in a project, break it into tasks and milestones, and review progress, comments, timesheets, calendar and team workload.
+
+<img src="assets/screenshots/projects.jpg" width="100%" alt="Nexora project list">
+
+### Platform: assign access and update your profile
+
+Choose from 30 department-grouped workspace roles, review the role on each team member, and let each user edit their profile photo and change their password in personal settings.
+
+<table>
+  <tr>
+    <td><img src="assets/screenshots/platform-roles.jpg" width="100%" alt="Workspace roles grouped by department"></td>
+    <td><img src="assets/screenshots/team-access.jpg" width="100%" alt="Team directory with roles and departments"></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="assets/screenshots/profile-settings.jpg" width="100%" alt="Profile photo and password settings"></td>
+  </tr>
+</table>
+
 ## Project structure
 
 ```text
