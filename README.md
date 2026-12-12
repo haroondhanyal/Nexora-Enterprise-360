@@ -28,6 +28,31 @@ The app runs with Node.js and browser JavaScript. It has no third-party runtime 
   </tr>
 </table>
 
+### Icon-guided forms, reports and audit
+
+Add/edit forms and filters use a shared icon dropdown: the selected value keeps its icon visible, and the menu shows a matching icon and title-cased label for every choice. Status badges, lead sources, task priority/repeat, leave type, category, department, visibility and approval record types use the same icon language. Customer phone entry pairs a country flag and calling code with the local number; Nexora stores the combined international number.
+
+<table>
+  <tr>
+    <td><img src="assets/screenshots/customer-form-country.jpg" width="100%" alt="Customer form with country flag and international calling code selector"></td>
+    <td><img src="assets/screenshots/task-form-icons.jpg" width="100%" alt="Task form with icon choices for assignment, priority, repeat and status"></td>
+  </tr>
+  <tr>
+    <td><img src="assets/screenshots/ticket-visibility-icons.jpg" width="100%" alt="Ticket comment visibility choices with audience icons"></td>
+    <td><img src="assets/screenshots/report-type-icons.jpg" width="100%" alt="Report type picker with icon and local CSV export"></td>
+  </tr>
+  <tr>
+    <td><img src="assets/screenshots/approval-type-icons.jpg" width="100%" alt="Approval request type selector with record icons"></td>
+    <td><img src="assets/screenshots/lead-source-icons.jpg" width="100%" alt="Lead source selector with icons"></td>
+  </tr>
+  <tr><td colspan="2"><img src="assets/screenshots/leave-type-icons.jpg" width="100%" alt="Leave type selector with icons"></td></tr>
+  <tr><td colspan="2"><img src="assets/screenshots/audit.jpg" width="100%" alt="Searchable audit timeline with actor, module and record details"></td></tr>
+</table>
+
+The audit timeline can be searched by action, person or record and filtered by module. Team workload shows each employee's department, open assigned tasks and approved hours, with direct links to the task or employee screens when the list is empty.
+
+<img src="assets/screenshots/workload.jpg" width="100%" alt="Team workload grouped by employee and department">
+
 ## Nexora apps
 
 | App | Business area and local services | Screen folders | API contracts |

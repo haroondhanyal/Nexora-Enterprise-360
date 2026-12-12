@@ -23,7 +23,7 @@ export const screen = {
         "visibility",
         "Visibility",
         "select",
-        "Internal|Customer update"
+        "Internal|Team only|Customer update|Public reply|Private note"
       ]
     ]
   },
