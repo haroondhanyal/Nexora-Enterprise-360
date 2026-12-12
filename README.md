@@ -69,6 +69,8 @@ test/                           # API workflow and app-folder coverage
 
 - Sign-in, workspace sign-up, invitation acceptance and password recovery share a responsive branded layout with a decorative product panel on wide screens.
 - Form fields have clear labels and examples; password fields include a show/hide control.
+- Workspace access includes 30 built-in roles grouped by department. Team invitations show the role's department and access list.
+- Profile settings let each user change their name and photo (PNG/JPEG/WebP, up to 10 MB) and securely change their password with current, new and confirm fields.
 - Choose one of 10 appearance models, including System default, light, dark and high-contrast options. System default follows the device setting.
 - Fine-tune the look with 20 accent colors; appearance and color selections are saved in this browser.
 
@@ -81,6 +83,8 @@ test/                           # API workflow and app-folder coverage
 5. Open <http://localhost:3000>, create a workspace and sign in as its owner.
 
 The JSON database is created at `data/nexora.json` on the first write. Stop the server before copying this file for a backup. It contains business data and password hashes; keep it private. This storage is intended for one local instance and does not support concurrent multi-server writes or managed backups.
+
+To add local sample records for an empty workspace, run `npm run seed:demo`. It fills all 65 module record groups and adds 30 role directory entries while preserving users and passwords. The command stops without changes if business records already exist, and it only runs once per database.
 
 ## App capabilities
 

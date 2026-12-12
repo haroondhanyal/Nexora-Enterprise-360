@@ -22,7 +22,7 @@ export const screen = {
         "role",
         "Role",
         "select",
-        "Department Manager|Team Leader|Sales Representative|Marketing Manager|Accountant|Logistics Manager|Fleet Manager|Supply Chain Manager|Warehouse Manager|Project Manager|Finance Manager|HR Manager|Driver|Employee"
+        "Organization Owner|Organization Admin|Department Manager|Team Leader|Sales Representative|Sales Manager|Customer Support Agent|Marketing Manager|Accountant|Finance Manager|Payroll Specialist|Accounts Payable Specialist|Accounts Receivable Specialist|Logistics Manager|Fleet Manager|Driver|Dispatch Coordinator|Fleet Technician|Delivery Coordinator|Supply Chain Manager|Warehouse Manager|Procurement Manager|Purchasing Agent|Inventory Controller|Project Manager|Project Coordinator|HR Manager|HR Specialist|Recruiter|Employee"
       ],
       [
         "branchId",
@@ -45,6 +45,10 @@ export const screen = {
     [
       "role",
       "Role"
+    ],
+    [
+      "department",
+      "Department"
     ],
     [
       "branchId",
