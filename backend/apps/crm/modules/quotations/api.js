@@ -3,6 +3,7 @@ module.exports = {
   "name": "quotations",
   "route": "/api/quotations",
   "fields": [
+    'branchId',
     "name",
     "customer",
     "amount",

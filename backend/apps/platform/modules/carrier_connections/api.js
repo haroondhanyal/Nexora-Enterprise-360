@@ -3,6 +3,7 @@ module.exports = {
   "name": "carrier_connections",
   "route": "/api/carrier_connections",
   "fields": [
+    'branchId',
     "name",
     "provider",
     "trackingBaseUrl",

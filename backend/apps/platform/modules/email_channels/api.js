@@ -3,6 +3,7 @@ module.exports = {
   "name": "email_channels",
   "route": "/api/email_channels",
   "fields": [
+    'branchId',
     "name",
     "provider",
     "senderEmail",

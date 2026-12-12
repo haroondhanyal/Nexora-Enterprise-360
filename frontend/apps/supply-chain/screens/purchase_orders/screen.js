@@ -6,7 +6,7 @@ export const screen = {
   "renderer": "moduleScreen",
   "definition": {
     "title": "Purchase orders",
-    "description": "Create supplier orders and receive them into a warehouse once approved.",
+    "description": "Create supplier orders with optional variant selection, then receive the matching variant stock after approval.",
     "add": "Create purchase order",
     "fields": [
       [
@@ -31,6 +31,13 @@ export const screen = {
         "Product",
         "relation",
         "products"
+      ],
+      [
+        "variantId",
+        "Product variant (optional)",
+        "relation",
+        "product_variants",
+        true
       ],
       [
         "warehouseId",

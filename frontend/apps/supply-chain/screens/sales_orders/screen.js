@@ -6,7 +6,7 @@ export const screen = {
   "renderer": "moduleScreen",
   "definition": {
     "title": "Sales orders",
-    "description": "Reserve a customer order and deduct stock once it is fulfilled.",
+    "description": "Create customer orders with optional variant selection; fulfillment checks and deducts the selected variant stock.",
     "add": "Create sales order",
     "fields": [
       [
@@ -24,6 +24,13 @@ export const screen = {
         "Product",
         "relation",
         "products"
+      ],
+      [
+        "variantId",
+        "Product variant (optional)",
+        "relation",
+        "product_variants",
+        true
       ],
       [
         "warehouseId",

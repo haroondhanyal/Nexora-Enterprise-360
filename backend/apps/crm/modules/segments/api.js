@@ -3,6 +3,7 @@ module.exports = {
   "name": "segments",
   "route": "/api/segments",
   "fields": [
+    'branchId',
     "name",
     "audience",
     "filterField",

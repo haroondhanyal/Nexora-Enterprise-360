@@ -3,6 +3,7 @@ module.exports = {
   "name": "campaigns",
   "route": "/api/campaigns",
   "fields": [
+    'branchId',
     "name",
     "channel",
     "segmentId",

@@ -3,6 +3,7 @@ module.exports = {
   "name": "payments",
   "route": "/api/payments",
   "fields": [
+    'branchId',
     "name",
     "invoiceId",
     "amount",

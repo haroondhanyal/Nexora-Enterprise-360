@@ -99,8 +99,12 @@ import { screen as screen_carrier_connections } from '../apps/platform/screens/c
 import { screen as screen_ai_providers } from '../apps/platform/screens/ai_providers/screen.js';
 import { screen as screen_payment_gateways } from '../apps/platform/screens/payment_gateways/screen.js';
 import { screen as screen_barcode_scans } from '../apps/supply-chain/screens/barcode_scans/screen.js';
+import { screen as screen_leave_requests } from '../apps/hrm/screens/leave_requests/screen.js';
+import { screen as screen_approval_policies } from '../apps/erp/screens/approval_policies/screen.js';
 export const screens = {
   'barcode_scans': screen_barcode_scans,
+  'leave_requests': screen_leave_requests,
+  'approval_policies': screen_approval_policies,
   'customs_documents': screen_customs_documents,
   'route_plans': screen_route_plans,
   'branches': screen_branches,

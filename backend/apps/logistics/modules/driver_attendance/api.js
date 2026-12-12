@@ -3,6 +3,7 @@ module.exports = {
   "name": "driver_attendance",
   "route": "/api/driver_attendance",
   "fields": [
+    'branchId',
     "name",
     "driverId",
     "attendanceDate",

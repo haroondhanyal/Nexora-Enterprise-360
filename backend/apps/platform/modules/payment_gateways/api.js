@@ -3,6 +3,7 @@ module.exports = {
   "name": "payment_gateways",
   "route": "/api/payment_gateways",
   "fields": [
+    'branchId',
     "name",
     "provider",
     "currency",

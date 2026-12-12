@@ -3,6 +3,7 @@ module.exports = {
   "name": "stock_movements",
   "route": "/api/stock_movements",
   "fields": [
+    'branchId',
     "name",
     "productId",
     "variantId",

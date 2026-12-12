@@ -6,5 +6,6 @@ These per-module field contracts are loaded by the shared local API at startup. 
 |---|---|---|---|
 | `assets` | Assets | `/api/assets` | [`api.js`](./modules/assets/api.js) |
 | `employees` | Employees | `/api/employees` | [`api.js`](./modules/employees/api.js) |
+| `leave_requests` | Leave Requests | `/api/leave_requests` | [`api.js`](./modules/leave_requests/api.js) |
 | `payroll` | Payroll | `/api/payroll` | [`api.js`](./modules/payroll/api.js) |
 | `timesheets` | Timesheets | `/api/timesheets` | [`api.js`](./modules/timesheets/api.js) |

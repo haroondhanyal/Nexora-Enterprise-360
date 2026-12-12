@@ -3,6 +3,7 @@ module.exports = {
   "name": "timesheets",
   "route": "/api/timesheets",
   "fields": [
+    'branchId',
     "name",
     "employeeId",
     "projectId",

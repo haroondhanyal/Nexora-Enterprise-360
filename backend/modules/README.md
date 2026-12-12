@@ -3,7 +3,7 @@
 Contracts are grouped by product app under `backend/apps/<app>/modules/<module>/api.js`. The shared router preserves stable API route names.
 
 | Product app | Module | Route | Contract |
-|---|---|---|---|
+|---|---|---|---|---|
 | Nexora CRM | `campaigns` | `/api/campaigns` | [`api.js`](../apps/crm/modules/campaigns/api.js) |
 | Nexora CRM | `contracts` | `/api/contracts` | [`api.js`](../apps/crm/modules/contracts/api.js) |
 | Nexora CRM | `customers` | `/api/customers` | [`api.js`](../apps/crm/modules/customers/api.js) |
@@ -41,9 +41,11 @@ Contracts are grouped by product app under `backend/apps/<app>/modules/<module>/
 | Nexora Supply Chain | `warehouses` | `/api/warehouses` | [`api.js`](../apps/supply-chain/modules/warehouses/api.js) |
 | Nexora HRM | `assets` | `/api/assets` | [`api.js`](../apps/hrm/modules/assets/api.js) |
 | Nexora HRM | `employees` | `/api/employees` | [`api.js`](../apps/hrm/modules/employees/api.js) |
+| Nexora HRM | `leave_requests` | `/api/leave_requests` | [`api.js`](../apps/hrm/modules/leave_requests/api.js) |
 | Nexora HRM | `payroll` | `/api/payroll` | [`api.js`](../apps/hrm/modules/payroll/api.js) |
 | Nexora HRM | `timesheets` | `/api/timesheets` | [`api.js`](../apps/hrm/modules/timesheets/api.js) |
 | Nexora ERP | `accounts` | `/api/accounts` | [`api.js`](../apps/erp/modules/accounts/api.js) |
+| Nexora ERP | `approval_policies` | `/api/approval_policies` | [`api.js`](../apps/erp/modules/approval_policies/api.js) |
 | Nexora ERP | `approval_requests` | `/api/approval_requests` | [`api.js`](../apps/erp/modules/approval_requests/api.js) |
 | Nexora ERP | `bank_accounts` | `/api/bank_accounts` | [`api.js`](../apps/erp/modules/bank_accounts/api.js) |
 | Nexora ERP | `bank_transactions` | `/api/bank_transactions` | [`api.js`](../apps/erp/modules/bank_transactions/api.js) |

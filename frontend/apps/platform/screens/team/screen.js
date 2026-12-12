@@ -6,7 +6,7 @@ export const screen = {
   "renderer": "moduleScreen",
   "definition": {
     "title": "Team directory",
-    "description": "Invite teammates with a role-scoped, single-use link or manage existing access.",
+    "description": "Invite teammates with a role-scoped, single-use link; optionally assign them to a data-isolated branch.",
     "add": "Invite teammate",
     "fields": [
       [
@@ -23,6 +23,13 @@ export const screen = {
         "Role",
         "select",
         "Department Manager|Team Leader|Sales Representative|Marketing Manager|Accountant|Logistics Manager|Fleet Manager|Supply Chain Manager|Warehouse Manager|Project Manager|Finance Manager|HR Manager|Driver|Employee"
+      ],
+      [
+        "branchId",
+        "Assigned branch (optional)",
+        "relation",
+        "branches",
+        true
       ]
     ]
   },
@@ -38,6 +45,10 @@ export const screen = {
     [
       "role",
       "Role"
+    ],
+    [
+      "branchId",
+      "Branch"
     ],
     [
       "status",

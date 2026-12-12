@@ -4,7 +4,7 @@ These per-module field contracts are loaded by the shared local API at startup. 
 
 | Module ID | Area | Route | Contract |
 |---|---|---|---|
-| `project_milestones` | Project milestones | `None` | [`api.js`](./modules/project_milestones/api.js) |
+| `project_milestones` | Project Milestones | `/api/project_milestones` | [`api.js`](./modules/project_milestones/api.js) |
 | `projects` | Projects | `/api/projects` | [`api.js`](./modules/projects/api.js) |
-| `task_comments` | Task comments | `/api/task_comments` | [`api.js`](./modules/task_comments/api.js) |
+| `task_comments` | Task Comments | `/api/task_comments` | [`api.js`](./modules/task_comments/api.js) |
 | `tasks` | Tasks | `/api/tasks` | [`api.js`](./modules/tasks/api.js) |

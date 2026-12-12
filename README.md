@@ -31,12 +31,12 @@ The app runs with Node.js and browser JavaScript. It has no third-party runtime 
 ## Nexora apps
 
 | App | Business area and local services | Screen folders | API contracts |
-|---|---|---|---|---|
+|---|---|---|---|
 | **CRM** | Leads, customers, opportunities, quotations, contracts, support, segmentation and campaign planning. | [`frontend/apps/crm/screens/`](frontend/apps/crm/screens/) | [`backend/apps/crm/modules/`](backend/apps/crm/modules/) |
 | **Logistics** | Shipments, tracking, fleet, drivers, dispatch, trips, customs paperwork, freight, deliveries and local route planning. | [`frontend/apps/logistics/screens/`](frontend/apps/logistics/screens/) | [`backend/apps/logistics/modules/`](backend/apps/logistics/modules/) |
 | **Supply Chain** | Products and variants, warehouses, bins, lots, stock movements, supplier quotes, purchase/sales orders, returns and barcode desk. | [`frontend/apps/supply-chain/screens/`](frontend/apps/supply-chain/screens/) | [`backend/apps/supply-chain/modules/`](backend/apps/supply-chain/modules/) |
-| **HRM** | Employee records, payroll drafts, company assets and timesheets. | [`frontend/apps/hrm/screens/`](frontend/apps/hrm/screens/) | [`backend/apps/hrm/modules/`](backend/apps/hrm/modules/) |
-| **ERP** | Finance and accounting screens for invoices, payments, expenses, supplier bills, bank reconciliation, approvals, accounts and journal summaries. | [`frontend/apps/erp/screens/`](frontend/apps/erp/screens/) | [`backend/apps/erp/modules/`](backend/apps/erp/modules/) |
+| **HRM** | Employee records, leave requests, payroll drafts and withholding estimates, company assets and timesheets. | [`frontend/apps/hrm/screens/`](frontend/apps/hrm/screens/) | [`backend/apps/hrm/modules/`](backend/apps/hrm/modules/) |
+| **ERP** | Finance and accounting screens for invoices, payments, expenses, supplier bills, bank reconciliation, configurable approval policies and requests, accounts, journal entries and financial reports. | [`frontend/apps/erp/screens/`](frontend/apps/erp/screens/) | [`backend/apps/erp/modules/`](backend/apps/erp/modules/) |
 | **Projects** | Projects, milestones, tasks, comments, task board, calendar and team workload. | [`frontend/apps/projects/screens/`](frontend/apps/projects/screens/) | [`backend/apps/projects/modules/`](backend/apps/projects/modules/) |
 | **Platform** | Workspace, team access, roles, documents, notifications, analytics, reports, audit, local automation rules and integration setup records. | [`frontend/apps/platform/screens/`](frontend/apps/platform/screens/) | [`backend/apps/platform/modules/`](backend/apps/platform/modules/) |
 
@@ -94,8 +94,8 @@ The JSON database is created at `data/nexora.json` on the first write. Stop the 
 
 ### Supply Chain
 
-- Receive, issue, adjust and transfer inventory between warehouses/bins. Posted movements are retained as history and stock cannot be issued below the available amount.
-- Track expiry lots and variant-tagged movement balances. Untagged legacy stock remains at product level; order fulfillment is not yet variant-aware.
+- Receive, issue, adjust and transfer variant-aware inventory between warehouses/bins. Posted movements are retained as history and stock cannot be issued below the available product and variant balances.
+- Track expiry lots and variant-tagged movement balances. Purchase receipts and sales fulfillment carry the order variant into stock and check its available balance. Untagged legacy stock remains at product level.
 - Add product lines to draft purchase/sales orders, receive purchase orders into stock, fulfill sales orders from stock and limit returns to received quantities.
 - Record supplier quotes and enforce accepted quote supplier/product/pricing when linked to an order.
 - Print local Code 39 labels and record scans for matching products, variants and shipments. Camera scanning uses browser `BarcodeDetector` support and local camera permission.
@@ -103,15 +103,15 @@ The JSON database is created at `data/nexora.json` on the first write. Stop the 
 ### HRM
 
 - Maintain employee, payroll and asset records, plus project-linked timesheet entry and review.
-- Calculate draft payroll from entered base pay and deductions, then follow Draft → Approved → Paid.
-- This is a local workflow, not tax-calpliant payroll or statutory HR compliance software.
+- Generate monthly draft payroll from active employee salaries, apply a locally entered withholding estimate and other deductions, then follow Draft → Approved → Paid. The withholding estimate is not jurisdictional tax advice.
+- Submit employee leave requests for HR approval; employees see their own requests, while HR manages the organization records. Overlapping pending or approved dates are blocked.
 
 ### ERP and Finance
 
 - Create invoices and record payments against balances; draft supplier bills and record partial/full bill payments.
 - Import bank statement rows from CSV, then match exact amount/direction against local payment records.
-- Keep a chart of accounts and balanced debit/credit journal entries; the financial summary is derived from local entries and is not a full general ledger or compliant statement.
-- Submit local one-to-three-step approval requests for supported finance and purchasing records.
+- Keep a chart of accounts and balanced debit/credit journal entries; local financial reports derive a trial balance, fiscal-year income statement and balance sheet from account balances and journal entries. Review them before statutory use.
+- Configure active approver chains by record type and amount range; submitted requests advance to the next assigned approver and retain decision history. Branches can scope module records, linked documents, team invitations and inventory ledgers to assigned members.
 
 ### Projects
 
@@ -139,4 +139,4 @@ Run `npm test` for API workflow, tenant-scope and app-folder checks. JavaScript 
 
 ## Scope boundary
 
-This local build prioritizes clear screens and simple code. It does not provide live email/SMS, continuous GPS, road maps, external carriers/customs, payment gateway charges, AI provider calls, OAuth/two-factor login, branch-level data isolation, a durable job queue, full general-ledger posting or tax-compliant payroll. Provider setup screens save local metadata only. The app uses a local JSON store by request rather than a PostgreSQL/Redis/Next.js production architecture.
+This local build prioritizes clear screens and simple code. It does not provide live email/SMS, continuous GPS, road maps, external carriers/customs, payment gateway charges, AI provider calls, OAuth/two-factor login, a durable job queue, managed backups, statutory financial reporting or jurisdiction-compliant payroll tax. Provider setup screens save local metadata only. The app uses a local JSON store by request rather than a PostgreSQL/Redis/Next.js production architecture.

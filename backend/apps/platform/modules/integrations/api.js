@@ -3,6 +3,7 @@ module.exports = {
   "name": "integrations",
   "route": "/api/integrations",
   "fields": [
+    'branchId',
     "name",
     "provider",
     "direction",

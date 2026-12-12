@@ -3,6 +3,7 @@ module.exports = {
   "name": "shipments",
   "route": "/api/shipments",
   "fields": [
+    'branchId',
     "reference",
     "customerId",
     "salesOrderId",

@@ -6,7 +6,7 @@ export const screen = {
   "renderer": "moduleScreen",
   "definition": {
     "title": "Payroll records",
-    "description": "Calculate base pay minus entered deductions and track review status.",
+    "description": "Calculate local payroll estimates using base pay, other deductions and a per-record withholding rate. This is not statutory tax advice.",
     "add": "Create payroll record",
     "fields": [
       [
@@ -30,8 +30,15 @@ export const screen = {
       ],
       [
         "deductions",
-        "Deductions",
+        "Other deductions",
         "number"
+      ],
+      [
+        "taxRatePercent",
+        "Local withholding estimate (%)",
+        "number",
+        "",
+        true
       ],
       [
         "status",
@@ -61,6 +68,10 @@ export const screen = {
     [
       "deductions",
       "Deductions"
+    ],
+    [
+      "taxAmount",
+      "Tax estimate"
     ],
     [
       "netPay",

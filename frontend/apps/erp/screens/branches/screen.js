@@ -6,7 +6,7 @@ export const screen = {
   "renderer": "moduleScreen",
   "definition": {
     "title": "Branches",
-    "description": "Maintain local branch records. Existing records are still organization-scoped, not branch-isolated.",
+    "description": "Maintain branches and assign team members. New records created by assigned members are scoped to their branch.",
     "add": "Add branche",
     "fields": [
       [

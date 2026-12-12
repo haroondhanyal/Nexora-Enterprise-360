@@ -3,6 +3,7 @@ module.exports = {
   "name": "sales_order_lines",
   "route": "/api/sales_order_lines",
   "fields": [
+    'branchId',
     "salesOrderId",
     "productId",
     "variantId",

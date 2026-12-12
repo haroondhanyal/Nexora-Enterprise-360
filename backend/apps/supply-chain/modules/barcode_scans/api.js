@@ -3,6 +3,7 @@ module.exports = {
   "name": "barcode_scans",
   "route": "/api/barcode_scans",
   "fields": [
+    'branchId',
     "name",
     "barcode",
     "scanType",

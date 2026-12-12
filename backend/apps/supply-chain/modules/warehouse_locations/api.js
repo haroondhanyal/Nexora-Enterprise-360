@@ -3,6 +3,7 @@ module.exports = {
   "name": "warehouse_locations",
   "route": "/api/warehouse_locations",
   "fields": [
+    'branchId',
     "name",
     "warehouseId",
     "zone",

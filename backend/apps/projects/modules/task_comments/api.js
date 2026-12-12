@@ -3,6 +3,7 @@ module.exports = {
   "name": "task_comments",
   "route": "/api/task_comments",
   "fields": [
+    'branchId',
     "taskId",
     "comment",
     "visibility"

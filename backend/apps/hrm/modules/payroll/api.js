@@ -3,11 +3,14 @@ module.exports = {
   "name": "payroll",
   "route": "/api/payroll",
   "fields": [
+    'branchId',
     "name",
     "employeeId",
     "period",
     "basePay",
     "deductions",
+    "taxRatePercent",
+    "taxAmount",
     "status"
   ],
   "required": [

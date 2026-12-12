@@ -3,10 +3,12 @@ module.exports = {
   "name": "purchase_orders",
   "route": "/api/purchase_orders",
   "fields": [
+    'branchId',
     "name",
     "supplierId",
     "supplierQuoteId",
     "productId",
+    "variantId",
     "warehouseId",
     "quantity",
     "batchNumber",

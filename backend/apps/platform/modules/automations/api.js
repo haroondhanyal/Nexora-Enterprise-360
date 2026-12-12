@@ -3,6 +3,7 @@ module.exports = {
   "name": "automations",
   "route": "/api/automations",
   "fields": [
+    'branchId',
     "name",
     "triggerEvent",
     "moduleFilter",

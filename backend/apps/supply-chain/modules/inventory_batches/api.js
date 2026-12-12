@@ -3,6 +3,7 @@ module.exports = {
   "name": "inventory_batches",
   "route": "/api/inventory_batches",
   "fields": [
+    'branchId',
     "name",
     "productId",
     "variantId",

@@ -3,6 +3,7 @@ module.exports = {
   "name": "customers",
   "route": "/api/customers",
   "fields": [
+    'branchId',
     "name",
     "email",
     "company",

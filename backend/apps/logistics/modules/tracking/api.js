@@ -3,6 +3,7 @@ module.exports = {
   "name": "tracking",
   "route": "/api/tracking",
   "fields": [
+    'branchId',
     "shipmentId",
     "eventType",
     "location",

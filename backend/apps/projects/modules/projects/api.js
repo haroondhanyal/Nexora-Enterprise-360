@@ -3,6 +3,7 @@ module.exports = {
   "name": "projects",
   "route": "/api/projects",
   "fields": [
+    'branchId',
     "name",
     "owner",
     "team",

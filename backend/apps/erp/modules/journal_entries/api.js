@@ -3,6 +3,7 @@ module.exports = {
   "name": "journal_entries",
   "route": "/api/journal_entries",
   "fields": [
+    'branchId',
     "name",
     "entryDate",
     "debitAccountCode",

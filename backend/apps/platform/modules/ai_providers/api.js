@@ -3,6 +3,7 @@ module.exports = {
   "name": "ai_providers",
   "route": "/api/ai_providers",
   "fields": [
+    'branchId',
     "name",
     "provider",
     "model",

@@ -3,6 +3,7 @@ module.exports = {
   "name": "ticket_comments",
   "route": "/api/ticket_comments",
   "fields": [
+    'branchId',
     "ticketId",
     "comment",
     "visibility"

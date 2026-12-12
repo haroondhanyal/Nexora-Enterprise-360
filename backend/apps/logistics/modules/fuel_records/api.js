@@ -3,6 +3,7 @@ module.exports = {
   "name": "fuel_records",
   "route": "/api/fuel_records",
   "fields": [
+    'branchId',
     "name",
     "vehicleId",
     "fuelDate",

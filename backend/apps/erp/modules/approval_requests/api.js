@@ -3,12 +3,14 @@ module.exports = {
   "name": "approval_requests",
   "route": "/api/approval_requests",
   "fields": [
+    'branchId',
     "name",
     "resourceModule",
     "resourceId",
     "requestedBy",
     "approvalLevels",
     "currentLevel",
+    "approverChain",
     "approver",
     "decisionNotes",
     "status"

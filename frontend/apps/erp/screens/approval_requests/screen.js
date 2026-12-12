@@ -6,7 +6,7 @@ export const screen = {
   "renderer": "moduleScreen",
   "definition": {
     "title": "Approval requests",
-    "description": "Submit records for one-to-three local approval steps and retain decisions.",
+    "description": "Submit records through active amount-based approval policies and retain each decision.",
     "add": "Add approval request",
     "fields": [
       [
@@ -39,7 +39,7 @@ export const screen = {
       ],
       [
         "approver",
-        "Approver"
+        "Current approver"
       ],
       [
         "decisionNotes",

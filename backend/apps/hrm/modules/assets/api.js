@@ -3,6 +3,7 @@ module.exports = {
   "name": "assets",
   "route": "/api/assets",
   "fields": [
+    'branchId',
     "name",
     "category",
     "serialNumber",
