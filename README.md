@@ -1,20 +1,44 @@
 # Nexora Enterprise 360
 
+<p align="center">
+  <img src="assets/images/nexora-enterprise-360.svg" width="720" alt="Nexora Enterprise 360">
+</p>
+
 Nexora Enterprise 360 is a modular local business operations suite. Its CRM, logistics, supply chain, HRM, ERP, project management and platform tools share one sign-in, navigation shell and organization-scoped JSON store. Each product area keeps its own screen folders and API contracts so teams can find and maintain a feature in one place.
 
 The app runs with Node.js and browser JavaScript. It has no third-party runtime dependencies and uses a local JSON file instead of PostgreSQL, SQL Server, Redis or a hosted database.
 
+## App logos
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/images/modules/crm.svg" width="300" alt="Nexora CRM logo"></td>
+    <td align="center"><img src="assets/images/modules/hrm.svg" width="300" alt="Nexora HRM logo"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/images/modules/erp.svg" width="300" alt="Nexora ERP logo"></td>
+    <td align="center"><img src="assets/images/modules/supply-chain.svg" width="300" alt="Nexora Supply Chain logo"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/images/modules/logistics.svg" width="300" alt="Nexora Logistics logo"></td>
+    <td align="center"><img src="assets/images/modules/projects.svg" width="300" alt="Nexora Projects logo"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="assets/images/modules/platform.svg" width="300" alt="Nexora Platform logo"></td>
+  </tr>
+</table>
+
 ## Nexora apps
 
-| App | Logo | Business area and local services | Screen folders | API contracts |
+| App | Business area and local services | Screen folders | API contracts |
 |---|---|---|---|---|
-| **CRM** | ![Nexora CRM](assets/images/modules/crm.svg) | Leads, customers, opportunities, quotations, contracts, support, segmentation and campaign planning. | [`frontend/apps/crm/screens/`](frontend/apps/crm/screens/) | [`backend/apps/crm/modules/`](backend/apps/crm/modules/) |
-| **Logistics** | ![Nexora Logistics](assets/images/modules/logistics.svg) | Shipments, tracking, fleet, drivers, dispatch, trips, customs paperwork, freight, deliveries and local route planning. | [`frontend/apps/logistics/screens/`](frontend/apps/logistics/screens/) | [`backend/apps/logistics/modules/`](backend/apps/logistics/modules/) |
-| **Supply Chain** | ![Nexora Supply Chain](assets/images/modules/supply-chain.svg) | Products and variants, warehouses, bins, lots, stock movements, supplier quotes, purchase/sales orders, returns and barcode desk. | [`frontend/apps/supply-chain/screens/`](frontend/apps/supply-chain/screens/) | [`backend/apps/supply-chain/modules/`](backend/apps/supply-chain/modules/) |
-| **HRM** | ![Nexora HRM](assets/images/modules/hrm.svg) | Employee records, payroll drafts, company assets and timesheets. | [`frontend/apps/hrm/screens/`](frontend/apps/hrm/screens/) | [`backend/apps/hrm/modules/`](backend/apps/hrm/modules/) |
-| **ERP** | ![Nexora ERP](assets/images/modules/erp.svg) | Finance and accounting screens for invoices, payments, expenses, supplier bills, bank reconciliation, approvals, accounts and journal summaries. | [`frontend/apps/erp/screens/`](frontend/apps/erp/screens/) | [`backend/apps/erp/modules/`](backend/apps/erp/modules/) |
-| **Projects** | ![Nexora Projects](assets/images/modules/projects.svg) | Projects, milestones, tasks, comments, task board, calendar and team workload. | [`frontend/apps/projects/screens/`](frontend/apps/projects/screens/) | [`backend/apps/projects/modules/`](backend/apps/projects/modules/) |
-| **Platform** | ![Nexora Platform](assets/images/modules/platform.svg) | Workspace, team access, roles, documents, notifications, analytics, reports, audit, local automation rules and integration setup records. | [`frontend/apps/platform/screens/`](frontend/apps/platform/screens/) | [`backend/apps/platform/modules/`](backend/apps/platform/modules/) |
+| **CRM** | Leads, customers, opportunities, quotations, contracts, support, segmentation and campaign planning. | [`frontend/apps/crm/screens/`](frontend/apps/crm/screens/) | [`backend/apps/crm/modules/`](backend/apps/crm/modules/) |
+| **Logistics** | Shipments, tracking, fleet, drivers, dispatch, trips, customs paperwork, freight, deliveries and local route planning. | [`frontend/apps/logistics/screens/`](frontend/apps/logistics/screens/) | [`backend/apps/logistics/modules/`](backend/apps/logistics/modules/) |
+| **Supply Chain** | Products and variants, warehouses, bins, lots, stock movements, supplier quotes, purchase/sales orders, returns and barcode desk. | [`frontend/apps/supply-chain/screens/`](frontend/apps/supply-chain/screens/) | [`backend/apps/supply-chain/modules/`](backend/apps/supply-chain/modules/) |
+| **HRM** | Employee records, payroll drafts, company assets and timesheets. | [`frontend/apps/hrm/screens/`](frontend/apps/hrm/screens/) | [`backend/apps/hrm/modules/`](backend/apps/hrm/modules/) |
+| **ERP** | Finance and accounting screens for invoices, payments, expenses, supplier bills, bank reconciliation, approvals, accounts and journal summaries. | [`frontend/apps/erp/screens/`](frontend/apps/erp/screens/) | [`backend/apps/erp/modules/`](backend/apps/erp/modules/) |
+| **Projects** | Projects, milestones, tasks, comments, task board, calendar and team workload. | [`frontend/apps/projects/screens/`](frontend/apps/projects/screens/) | [`backend/apps/projects/modules/`](backend/apps/projects/modules/) |
+| **Platform** | Workspace, team access, roles, documents, notifications, analytics, reports, audit, local automation rules and integration setup records. | [`frontend/apps/platform/screens/`](frontend/apps/platform/screens/) | [`backend/apps/platform/modules/`](backend/apps/platform/modules/) |
 
 These are domain modules within one local application. They are not separately deployed microservices. Each screen still has an independent folder, form definition and table columns. A custom screen also keeps its renderer beside its definition.
 
