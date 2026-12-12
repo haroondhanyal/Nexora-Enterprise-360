@@ -1,0 +1,14 @@
+{
+  "name": "nexora-enterprise-360-modular",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Modular local business suite with separate CRM, HRM, ERP, logistics, supply chain and project screens",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,118 @@
+# Nexora Enterprise 360
+
+Nexora Enterprise 360 is a modular local business operations suite. Its CRM, logistics, supply chain, HRM, ERP, project management and platform tools share one sign-in, navigation shell and organization-scoped JSON store. Each product area keeps its own screen folders and API contracts so teams can find and maintain a feature in one place.
+
+The app runs with Node.js and browser JavaScript. It has no third-party runtime dependencies and uses a local JSON file instead of PostgreSQL, SQL Server, Redis or a hosted database.
+
+## Nexora apps
+
+| App | Logo | Business area and local services | Screen folders | API contracts |
+|---|---|---|---|---|
+| **CRM** | ![Nexora CRM](assets/images/modules/crm.svg) | Leads, customers, opportunities, quotations, contracts, support, segmentation and campaign planning. | [`frontend/apps/crm/screens/`](frontend/apps/crm/screens/) | [`backend/apps/crm/modules/`](backend/apps/crm/modules/) |
+| **Logistics** | ![Nexora Logistics](assets/images/modules/logistics.svg) | Shipments, tracking, fleet, drivers, dispatch, trips, customs paperwork, freight, deliveries and local route planning. | [`frontend/apps/logistics/screens/`](frontend/apps/logistics/screens/) | [`backend/apps/logistics/modules/`](backend/apps/logistics/modules/) |
+| **Supply Chain** | ![Nexora Supply Chain](assets/images/modules/supply-chain.svg) | Products and variants, warehouses, bins, lots, stock movements, supplier quotes, purchase/sales orders, returns and barcode desk. | [`frontend/apps/supply-chain/screens/`](frontend/apps/supply-chain/screens/) | [`backend/apps/supply-chain/modules/`](backend/apps/supply-chain/modules/) |
+| **HRM** | ![Nexora HRM](assets/images/modules/hrm.svg) | Employee records, payroll drafts, company assets and timesheets. | [`frontend/apps/hrm/screens/`](frontend/apps/hrm/screens/) | [`backend/apps/hrm/modules/`](backend/apps/hrm/modules/) |
+| **ERP** | ![Nexora ERP](assets/images/modules/erp.svg) | Finance and accounting screens for invoices, payments, expenses, supplier bills, bank reconciliation, approvals, accounts and journal summaries. | [`frontend/apps/erp/screens/`](frontend/apps/erp/screens/) | [`backend/apps/erp/modules/`](backend/apps/erp/modules/) |
+| **Projects** | ![Nexora Projects](assets/images/modules/projects.svg) | Projects, milestones, tasks, comments, task board, calendar and team workload. | [`frontend/apps/projects/screens/`](frontend/apps/projects/screens/) | [`backend/apps/projects/modules/`](backend/apps/projects/modules/) |
+| **Platform** | ![Nexora Platform](assets/images/modules/platform.svg) | Workspace, team access, roles, documents, notifications, analytics, reports, audit, local automation rules and integration setup records. | [`frontend/apps/platform/screens/`](frontend/apps/platform/screens/) | [`backend/apps/platform/modules/`](backend/apps/platform/modules/) |
+
+These are domain modules within one local application. They are not separately deployed microservices. Each screen still has an independent folder, form definition and table columns. A custom screen also keeps its renderer beside its definition.
+
+## Project structure
+
+```text
+frontend/
+  apps/
+    crm/screens/<screen>/{screen.js,render.js}
+    hrm/screens/<screen>/{screen.js,render.js}
+    erp/screens/<screen>/{screen.js,render.js}
+    logistics/screens/<screen>/{screen.js,render.js}
+    supply-chain/screens/<screen>/{screen.js,render.js}
+    projects/screens/<screen>/{screen.js,render.js}
+    platform/screens/<screen>/{screen.js,render.js}
+  screens/index.js             # Screen registry
+  app.js                        # Shared shell, navigation and API client
+backend/
+  apps/<app>/modules/<module>/api.js  # Per-module API contract
+  modules/index.js              # Loads each app's API contracts
+  server.js                     # Auth, tenant rules, workflows and JSON storage
+assets/images/modules/          # App logos (local SVG)
+data/nexora.json                # Created locally on the first save
+test/                           # API workflow and app-folder coverage
+```
+
+## Run locally in VS Code
+
+1. Install Node.js 20 or newer.
+2. Open this folder in VS Code.
+3. Optionally copy `.env.example` to `.env` to set the port or local JSON data path.
+4. Run `npm start` in the integrated terminal (or `npm run dev` while editing).
+5. Open <http://localhost:3000>, create a workspace and sign in as its owner.
+
+The JSON database is created at `data/nexora.json` on the first write. Stop the server before copying this file for a backup. It contains business data and password hashes; keep it private. This storage is intended for one local instance and does not support concurrent multi-server writes or managed backups.
+
+## App capabilities
+
+### CRM
+
+- Score leads from contact details and qualification; prevent duplicate lead/customer emails within an organization.
+- Convert leads into customers, associate opportunities and quotations, print quotations through the browser PDF dialog, and track contract dates.
+- Filter leads/customers with saved segments and plan email/SMS campaigns with manually entered metrics. Campaign sending is not connected.
+- Track support ticket SLAs and add immutable author-stamped comments.
+
+### Logistics
+
+- Link shipments to customers and sales orders; create public tracking numbers and show saved shipment updates.
+- Assign trips to available drivers and vehicles, prevent active assignment conflicts, and release resources when trips close.
+- Capture a one-time GPS snapshot for an active assigned trip when the user permits browser location access.
+- Store delivery signatures/photos as private local documents linked to shipments.
+- Make a local route estimate from coordinate-tagged stops using nearest-next-stop ordering and straight-line distance. Road routing and carrier/customs connections are not active.
+
+### Supply Chain
+
+- Receive, issue, adjust and transfer inventory between warehouses/bins. Posted movements are retained as history and stock cannot be issued below the available amount.
+- Track expiry lots and variant-tagged movement balances. Untagged legacy stock remains at product level; order fulfillment is not yet variant-aware.
+- Add product lines to draft purchase/sales orders, receive purchase orders into stock, fulfill sales orders from stock and limit returns to received quantities.
+- Record supplier quotes and enforce accepted quote supplier/product/pricing when linked to an order.
+- Print local Code 39 labels and record scans for matching products, variants and shipments. Camera scanning uses browser `BarcodeDetector` support and local camera permission.
+
+### HRM
+
+- Maintain employee, payroll and asset records, plus project-linked timesheet entry and review.
+- Calculate draft payroll from entered base pay and deductions, then follow Draft → Approved → Paid.
+- This is a local workflow, not tax-calpliant payroll or statutory HR compliance software.
+
+### ERP and Finance
+
+- Create invoices and record payments against balances; draft supplier bills and record partial/full bill payments.
+- Import bank statement rows from CSV, then match exact amount/direction against local payment records.
+- Keep a chart of accounts and balanced debit/credit journal entries; the financial summary is derived from local entries and is not a full general ledger or compliant statement.
+- Submit local one-to-three-step approval requests for supported finance and purchasing records.
+
+### Projects
+
+- Link tasks and milestones to projects, calculate project progress, and view timelines, task calendar and workload.
+- Use task prerequisites and parent/child relationships; dependencies block early completion. Weekly/monthly recurring tasks create their next occurrence when completed.
+- Keep task comments as immutable activity history and enter timesheets against employees, projects and tasks.
+
+### Platform
+
+- Create an organization, invite team members, manage built-in roles and store private documents locally.
+- View role-scoped analytics/CSV reports, audit history, notifications and rule-based business insights.
+- Store integration, email, carrier, AI and payment-provider setup metadata. Provider calls, email delivery and paid subscription renewals are not connected.
+
+## API and data conventions
+
+- API routes keep their stable names, for example `/api/employees`, `/api/leads` and `/api/stock_movements`.
+- The shared API loader reads module contracts from each `backend/apps/<app>/modules/<module>/api.js` folder.
+- Login, organization scoping, role checks and common field validation run in `backend/server.js`.
+- Browser screens are registered in `frontend/screens/index.js`; product screens are served from `/apps/<app>/screens/...`.
+- All data stays local in JSON. No PostgreSQL or other external database is used.
+
+## Validation
+
+Run `npm test` for API workflow, tenant-scope and app-folder checks. JavaScript syntax can be checked with Node.js. The test suite uses only built-in Node modules.
+
+## Scope boundary
+
+This local build prioritizes clear screens and simple code. It does not provide live email/SMS, continuous GPS, road maps, external carriers/customs, payment gateway charges, AI provider calls, OAuth/two-factor login, branch-level data isolation, a durable job queue, full general-ledger posting or tax-compliant payroll. Provider setup screens save local metadata only. The app uses a local JSON store by request rather than a PostgreSQL/Redis/Next.js production architecture.
