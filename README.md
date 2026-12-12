@@ -69,7 +69,8 @@ test/                           # API workflow and app-folder coverage
 
 - Sign-in, workspace sign-up, invitation acceptance and password recovery share a responsive branded layout with a decorative product panel on wide screens.
 - Form fields have clear labels and examples; password fields include a show/hide control.
-- Choose from 20 accent color themes with the palette button. The selection is saved in this browser and applies across visits.
+- Choose one of 10 appearance models, including System default, light, dark and high-contrast options. System default follows the device setting.
+- Fine-tune the look with 20 accent colors; appearance and color selections are saved in this browser.
 
 ## Run locally in VS Code
 
