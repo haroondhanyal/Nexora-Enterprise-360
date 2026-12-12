@@ -65,6 +65,12 @@ data/nexora.json                # Created locally on the first save
 test/                           # API workflow and app-folder coverage
 ```
 
+## Appearance and sign-in
+
+- Sign-in, workspace sign-up, invitation acceptance and password recovery share a responsive branded layout with a decorative product panel on wide screens.
+- Form fields have clear labels and examples; password fields include a show/hide control.
+- Choose from 20 accent color themes with the palette button. The selection is saved in this browser and applies across visits.
+
 ## Run locally in VS Code
 
 1. Install Node.js 20 or newer.
